@@ -98,7 +98,7 @@ Specialized scrapers for popular e-commerce platforms.
 - **[quick-start-guide](https://github.com/oxylabs/quick-start-guide/blob/main/Guides/E-Commerce%20Websites.md):** A tutorial on using Oxylabs' Web Scraper API for E-Commerce targets.
 - **[amazon-asin-scraper](https://github.com/oxylabs/amazon-asin-scraper):** Extract product ASINs from Amazon.
 - **[bypass-amazon-captcha](https://github.com/oxylabs/how-to-bypass-amazon-captcha):** Bypass CAPTCHA when extracting public data from Amazon.
-- **[amazon-review-scraper](https://github.com/oxylabs/amazon-review-scraper):** Extract Amazonreview data.
+- **[amazon-scraper](https://github.com/oxylabs/amazon-scraper):** Extract Amazon search, product, offer listing, review, and seller data.
 - **[ebay-scraper](https://github.com/oxylabs/ebay-scraper):** Extract product details from eBay.
 - **[alibaba-scraper](https://github.com/oxylabs/alibaba-scraper):** Extract data from Alibaba for e-commerce analysis.
 - **[walmart-scraper](https://github.com/oxylabs/walmart-scraper):** Scrape product information from Walmart.
