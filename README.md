@@ -102,7 +102,7 @@ Specialized scrapers for popular e-commerce platforms.
 - **[ebay-scraper](https://github.com/oxylabs/ebay-scraper):** Extract product details from eBay.
 - **[alibaba-scraper](https://github.com/oxylabs/alibaba-scraper):** Extract data from Alibaba for e-commerce analysis.
 - **[walmart-scraper](https://github.com/oxylabs/walmart-scraper):** Scrape product information from Walmart.
-- **[wayfair-scraper](https://github.com/oxylabs/wayfair-scraper):** Extract titles, prices, reviews Wayfair.
+- **[wayfair-scraper](https://github.com/oxylabs/how-to-scrape-wayfair):** Extract titles, prices, reviews Wayfair.
 - **[zara-scraper](https://github.com/oxylabs/zara-scraper):** Extract data from Zara's online store.
 - **[redbubble-scraper](https://github.com/oxylabs/redbubble-scraper):** Extract data from the Redbubble platform.
 - **[aliexpress-scraper](https://github.com/oxylabs/aliexpress-scraper):** Extract prices, product details, and ratings.
@@ -138,7 +138,7 @@ Guides and tools for parsing and processing scraped data.
 
 - **[parse-html-pyquery](https://github.com/oxylabs/parse-html-pyquery):** Tutorial for parsing HTML with PyQuery in Python.
 - **[beautiful-soup-parsing-tutorial](https://github.com/oxylabs/beautiful-soup-parsing-tutorial):** Tutorial for using Beautiful Soup to parse data in Python.
-- **[pandas-read-html](https://github.com/oxylabs/pandas-read-html):** Tutorial for reading HTML tables with pandas.
+- **[pandas-read-html](https://github.com/oxylabs/pandas-read-html-tables):** Tutorial for reading HTML tables with pandas.
 - **[date-parser-tutorial](https://github.com/oxylabs/Date-Parser-Tutorial):** Tutorial for parsing dates in Python.
 - **[parse-xml-in-python](https://github.com/oxylabs/how-to-parse-xml-in-python):** Tutorial for parsing XML data in Python.
 - **[price-parsing-tutorial](https://github.com/oxylabs/Price-Parsing-Tutorial):** Tutorial for parsing prices in Python.
