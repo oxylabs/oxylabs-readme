@@ -10,13 +10,37 @@
 
 We provide premium proxy services and web scraping solutions, trusted by developers worldwide. Our GitHub organisation offers tools, SDKs, and tutorials. Explore our repositories' collections:
 
+- [What is this repository?](#what-is-this-repository)
+- [Open-Source projects](#-open-source-projects)
+- [SDKs and integrations](#-sdks-and-integrations)
+- [Tutorials and guides](#-tutorials-and-guides)
+- [Google scraping solutions](#-google-scraping-solutions)
+- [E-commerce scraping tutorials](#-e-commerce-scraping-tutorials)
+- [Other websites](#-other-websites)
+- [Data parsing and processing](#-data-parsing-and-processing)
+- [Proxy solutions](#-proxy-solutions)
+- [Community contributions](#-community-contributions)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What is this repository?
+
+This is the index to the Oxylabs organisation on GitHub. Everything public is listed below, grouped by what you would be looking for: open-source tools, SDKs and integrations, language tutorials, target-specific scrapers, parsing guides and proxy setup.
+
+The repositories fall into two kinds. Some are products or libraries you install and use — the SDKs, the MCP servers, OxyParser, OxyMouse. The rest are worked examples: a single scraping or parsing problem, solved in full, with runnable code and an explanation.
+
+If you are starting from nothing, [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877) is the current data collection product — its [quick start](https://developers.oxylabs.io/get-started/quick-start-web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877) gets a first request working — and [quick-start-guide](https://github.com/oxylabs/quick-start-guide) is the repository version of the same walk-through.
+
 ## 🔧 Open-Source projects
 
-Open-source frameworks designed to facilitate your web scraping projecs.
+Open-source frameworks designed to facilitate your web scraping projects.
 
-- **[OxyParser](https://github.com/oxylabs/OxyParser):** Oxy®Parser simplifies HTML parsing by leveraging LLMs and Pydantic models. Define your HTML structure with Pydantic, and let OxyParser automatically transform HTML into structured data models.
-- **[OxyMouse](https://github.com/oxylabs/OxyMouse):** Generates realistic mouse movement paths using advanced algorithms.
-- **[Web Scraper API Scheduler](https://github.com/oxylabs/Oxylabs-Web-Scraper-API-Scheduler/):** Quickly start and test Scraper API payloads with basic programming knowledge. 
+- **[OxyParser](https://github.com/oxylabs/oxyparser):** Oxy®Parser simplifies HTML parsing by leveraging LLMs and Pydantic models. Define your HTML structure with Pydantic, and let OxyParser automatically transform HTML into structured data models.
+- **[OxyMouse](https://github.com/oxylabs/oxymouse):** Generates realistic mouse movement paths using advanced algorithms.
+- **[Web Scraper API Scheduler](https://github.com/oxylabs/oxylabs-web-scraper-api-scheduler):** Quickly start and test Scraper API payloads with basic programming knowledge. 
   
 
 ## 📦 SDKs and integrations
@@ -51,7 +75,7 @@ Tutorials and guides to help you get started with web scraping (organized by lan
 - **[how-to-make-web-scraping-faster](https://github.com/oxylabs/how-to-make-web-scraping-faster):** Tips to make web scraping faster with Python.
 - **[automate-competitors-benchmark-analysis](https://github.com/oxylabs/automate-competitors-benchmark-analysis):** Tutorial to automating competitors’ & benchmark analysis.
 - **[asynchronous-web-scraping-python](https://github.com/oxylabs/asynchronous-web-scraping-python):** A comparison of asynchronous and synchronous web scraping methods.
-- **[Python-Web-Scraping-Tutorial](https://github.com/oxylabs/Python-Web-Scraping-Tutorial):** Guide to Python web scraping.
+- **[python-web-scraping-tutorial](https://github.com/oxylabs/python-web-scraping-tutorial):** Guide to Python web scraping.
 - **[oxycon2021-active-fingerprinting-pyppeteer](https://github.com/oxylabs/oxycon2021-active-fingerprinting-pyppeteer):** Tutorial for active fingerprinting with Pyppeteer.
 - **[best-buy-price-tracker](https://github.com/oxylabs/best-buy-price-tracker):** Scalable Best Buy price tracker tutorial.
 - **[walmart-price-tracker](https://github.com/oxylabs/walmart-price-tracker):** Walmart price tracker tutorial.
@@ -97,7 +121,7 @@ Specialized scrapers for popular e-commerce platforms.
 
 - **[quick-start-guide](https://github.com/oxylabs/quick-start-guide/blob/main/Guides/E-Commerce%20Websites.md):** A tutorial on using Oxylabs' Web Scraper API for E-Commerce targets.
 - **[amazon-asin-scraper](https://github.com/oxylabs/amazon-asin-scraper):** Extract product ASINs from Amazon.
-- **[bypass-amazon-captcha](https://github.com/oxylabs/how-to-bypass-amazon-captcha):** Bypass CAPTCHA when extracting public data from Amazon.
+- **[amazon-captcha-handling](https://github.com/oxylabs/how-to-handle-amazon-captcha):** CAPTCHA handling when extracting public data from Amazon.
 - **[amazon-scraper](https://github.com/oxylabs/amazon-scraper):** Extract Amazon search, product, offer listing, review, and seller data.
 - **[ebay-scraper](https://github.com/oxylabs/ebay-scraper):** Extract product details from eBay.
 - **[alibaba-scraper](https://github.com/oxylabs/alibaba-scraper):** Extract data from Alibaba for e-commerce analysis.
@@ -139,9 +163,9 @@ Guides and tools for parsing and processing scraped data.
 - **[parse-html-pyquery](https://github.com/oxylabs/parse-html-pyquery):** Tutorial for parsing HTML with PyQuery in Python.
 - **[beautiful-soup-parsing-tutorial](https://github.com/oxylabs/beautiful-soup-parsing-tutorial):** Tutorial for using Beautiful Soup to parse data in Python.
 - **[pandas-read-html](https://github.com/oxylabs/pandas-read-html-tables):** Tutorial for reading HTML tables with pandas.
-- **[date-parser-tutorial](https://github.com/oxylabs/Date-Parser-Tutorial):** Tutorial for parsing dates in Python.
+- **[date-parser-tutorial](https://github.com/oxylabs/date-parser-tutorial):** Tutorial for parsing dates in Python.
 - **[parse-xml-in-python](https://github.com/oxylabs/how-to-parse-xml-in-python):** Tutorial for parsing XML data in Python.
-- **[price-parsing-tutorial](https://github.com/oxylabs/Price-Parsing-Tutorial):** Tutorial for parsing prices in Python.
+- **[price-parsing-tutorial](https://github.com/oxylabs/price-parsing-tutorial):** Tutorial for parsing prices in Python.
 - **[python-parse-json](https://github.com/oxylabs/python-parse-json):** Tutorial for parsing JSON data with Python.
 - **[custom-parser-instructions](https://github.com/oxylabs/custom-parser-instructions):** Tutorial for writing parsing instructions with Oxylabs' Custom Parser.
 
@@ -154,7 +178,7 @@ Guides and tools for setting up and using proxies.
 - **[curl-with-proxy](https://github.com/oxylabs/curl-with-proxy):** A tutorial on using cURL command with proxies.
 - **[http-headers-with-curl](https://github.com/oxylabs/http-headers-with-curl):** Guide to sending and receiving HTTP headers using cURL.
 - **[rotating-proxies-javascript](https://github.com/oxylabs/rotating-proxies-javascript):** Tutorial for rotating proxies with JavaScript.
-- **[rotating-proxies-python](https://github.com/oxylabs/Rotating-Proxies-With-Python):** Tutorial for rotating proxies with Python.
+- **[rotating-proxies-python](https://github.com/oxylabs/rotating-proxies-with-python):** Tutorial for rotating proxies with Python.
 - **[wget-proxy](https://github.com/oxylabs/wget-proxy):** Tutorial for using wget command with proxies.
 - **[tamilyogi-proxy](https://github.com/oxylabs/tamilyogi-proxy):** Tutorial for TamilYogi proxies.
 - **[datacenter-proxies](https://github.com/oxylabs/datacenter-proxies):** Tutorial for Oxylabs' Datacenter proxies.
@@ -165,7 +189,58 @@ We welcome contributions from the community. If you would like to contribute to 
 
 Additionally, feel free to join our [Discord server](https://discord.gg/GbxmdGhZjq) to connect with other developers, share ideas, and stay updated on the latest developments.
 
+## Practical use cases
 
-## 💬 Get in Touch
+| Use case | Where to start |
+| --- | --- |
+| Making a first API request | [quick-start-guide](https://github.com/oxylabs/quick-start-guide) and [web-api](https://github.com/oxylabs/web-api) |
+| Calling the API from your language | [product-integrations](https://github.com/oxylabs/product-integrations) — C#, Java, Node.js, TypeScript, PHP, Python, Go |
+| Setting up proxies in a library | [proxy-integrations](https://github.com/oxylabs/proxy-integrations) and the per-library repositories above |
+| Learning web scraping in a language | The [Tutorials and guides](#-tutorials-and-guides) section, grouped by language |
+| Collecting data from a specific site | The [E-commerce](#-e-commerce-scraping-tutorials) and [Other websites](#-other-websites) sections |
+| Giving an AI agent access to the web | [web-api-mcp](https://github.com/oxylabs/web-api-mcp) and [web-api-skills](https://github.com/oxylabs/web-api-skills) |
 
-If you have questions or need support, reach out to us at support@oxylabs.io, or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise-related inquiries, contact your dedicated account manager.
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Where should I start?
+
+With [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877) and its [quick start](https://developers.oxylabs.io/get-started/quick-start-web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877) if you want data back from a target, or with the tutorial repository for your language if you are writing the collection yourself.
+
+### Do I need an Oxylabs account to use these repositories?
+
+Not for the tutorials — they are ordinary code you can read and run. The samples that call an Oxylabs product need credentials, which come from the [dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877).
+
+### What is the difference between Web API and Web Scraper API?
+
+Web API is the current product, with `/search` and `/scrape` endpoints. Web Scraper API is the earlier generation, listed in the documentation as Web Scraper API (Classic) and available to existing customers only.
+
+### Which repository covers proxy setup for my HTTP client?
+
+[proxy-integrations](https://github.com/oxylabs/proxy-integrations) is the hub; the [Proxy solutions](#-proxy-solutions) and [SDKs and integrations](#-sdks-and-integrations) sections above list the per-library guides.
+
+### Can I contribute?
+
+Yes — see the [Contribution Guidelines](https://github.com/oxylabs/oxylabs-readme/blob/main/CONTRIBUTING.md), and open an issue or a pull request on the repository you are improving.
+
+## Learn more
+
+- [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877) — managed fetching, rendering and parsing, and its [documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877)
+- [Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877) — residential, datacenter, ISP and mobile, with their [documentation](https://developers.oxylabs.io/products/proxies?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877)
+- [Quick start for Web API](https://developers.oxylabs.io/get-started/quick-start-web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877)
+- [Web scraping tutorials](https://github.com/oxylabs/web-scraping-tutorials) — the tutorial index in its own repository
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-readme&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
+
